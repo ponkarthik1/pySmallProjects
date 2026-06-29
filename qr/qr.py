@@ -1,0 +1,1 @@
+from qrc import app
